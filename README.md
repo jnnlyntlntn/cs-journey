@@ -2,8 +2,9 @@
 
 A blog about my Computer Science journey from 1st year to OJT. Plain HTML, CSS and JavaScript (SE101 Final Project).
 
-**Live site:** TODO paste Vercel URL
-**Repository:** TODO paste GitHub URL
+**Live site:** https://totoong-url-mo.vercel.app
+
+**Repository:** https://github.com/jnnlyntlntn/cs-journey
 
 ## Features
 Powder blue sidebar layout, dark mode, post search, filters, reading time, reading progress bar, previous/next links, validated contact form.
